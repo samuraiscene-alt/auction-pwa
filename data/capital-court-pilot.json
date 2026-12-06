@@ -4,7 +4,7 @@
   "collectionMode": "limited-pages-pilot",
   "complete": false,
   "source": "courtauction.go.kr",
-  "fetchedAt": "2026-12-05T00:55:20.493Z",
+  "fetchedAt": "2026-12-06T00:00:47.653Z",
   "regions": {
     "서울": {
       "returned": 400,
@@ -13,7 +13,7 @@
     },
     "경기": {
       "returned": 400,
-      "total": 7268,
+      "total": 7266,
       "processedPages": 8
     },
     "인천": {
@@ -20200,7 +20200,7 @@
   ],
   "validation": {
     "passed": true,
-    "checkedAt": "2026-12-05T00:55:20.500Z",
+    "checkedAt": "2026-12-06T00:00:47.662Z",
     "validatedItems": 782,
     "regions": {
       "서울": 324,
@@ -20208,13 +20208,11 @@
       "인천": 309
     },
     "comparedWithPrevious": true,
-    "overlap": 725,
+    "overlap": 782,
     "changed": 0,
-    "notSeenInNewSample": 37,
+    "notSeenInNewSample": 0,
     "note": "형식·표본 비교 검사이며 법원 원문 및 현재 매각 상태를 보증하지 않음",
-    "warnings": [
-      "이전 시범 목록에서 보이지 않는 물건 37건 (페이지 이동·수집 범위 차이 가능; 낙찰·취하로 단정 금지)"
-    ],
+    "warnings": [],
     "changeSamples": []
   }
 }

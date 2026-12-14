@@ -4,11 +4,11 @@
   "collectionMode": "limited-pages-pilot",
   "complete": false,
   "source": "courtauction.go.kr",
-  "fetchedAt": "2026-12-13T07:32:35.784Z",
+  "fetchedAt": "2026-12-14T07:49:48.306Z",
   "regions": {
     "서울": {
       "returned": 400,
-      "total": 1508,
+      "total": 1506,
       "processedPages": 8
     },
     "경기": {
@@ -18,7 +18,7 @@
     },
     "인천": {
       "returned": 400,
-      "total": 1053,
+      "total": 1052,
       "processedPages": 8
     }
   },
@@ -14877,29 +14877,6 @@
       ]
     },
     {
-      "id": "court-B000240|2025타경442|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경442",
-      "itemNo": "1",
-      "address": "인천광역시 서구 원당동 1033-7",
-      "saleDate": "2026-12-15",
-      "appraisalWon": 457000000,
-      "minimumWon": 457000000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21101",
-      "components": [
-        {
-          "address": "인천광역시 서구 원당동 1033-7",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        }
-      ]
-    },
-    {
       "id": "court-B000240|2025타경789|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -21304,11 +21281,34 @@
           "smallCode": "20110"
         }
       ]
+    },
+    {
+      "id": "court-B000240|2026타경500987|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2026타경500987",
+      "itemNo": "1",
+      "address": "인천광역시 남동구 간석동 214-11",
+      "saleDate": "2026-12-16",
+      "appraisalWon": 203000000,
+      "minimumWon": 142100000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20110",
+      "components": [
+        {
+          "address": "인천광역시 남동구 간석동 214-11",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20110"
+        }
+      ]
     }
   ],
   "validation": {
     "passed": true,
-    "checkedAt": "2026-12-13T07:32:35.796Z",
+    "checkedAt": "2026-12-14T07:49:48.316Z",
     "validatedItems": 850,
     "regions": {
       "서울": 321,
@@ -21316,11 +21316,13 @@
       "인천": 326
     },
     "comparedWithPrevious": true,
-    "overlap": 850,
+    "overlap": 849,
     "changed": 0,
-    "notSeenInNewSample": 0,
+    "notSeenInNewSample": 1,
     "note": "형식·표본 비교 검사이며 법원 원문 및 현재 매각 상태를 보증하지 않음",
-    "warnings": [],
+    "warnings": [
+      "이전 시범 목록에서 보이지 않는 물건 1건 (페이지 이동·수집 범위 차이 가능; 낙찰·취하로 단정 금지)"
+    ],
     "changeSamples": []
   }
 }

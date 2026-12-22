@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-20T21:32:44.137Z",
+  "attemptedAt": "2026-12-22T00:29:08.681Z",
   "outcome": "failed",
   "scope": "서울·경기·인천",
-  "reason": "connection_timeout",
-  "detail": "법원 서버 연결 시간 초과 · 이전 목록 유지"
+  "reason": "validation_rejected",
+  "detail": "법원 데이터 검증 미통과 · 이전 목록 유지"
 }

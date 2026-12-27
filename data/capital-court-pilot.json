@@ -4,21 +4,21 @@
   "collectionMode": "limited-pages-pilot",
   "complete": false,
   "source": "courtauction.go.kr",
-  "fetchedAt": "2026-12-26T21:45:05.868Z",
+  "fetchedAt": "2026-12-27T22:11:48.378Z",
   "regions": {
     "서울": {
       "returned": 400,
-      "total": 848,
+      "total": 1085,
       "processedPages": 8
     },
     "경기": {
       "returned": 400,
-      "total": 4154,
+      "total": 5055,
       "processedPages": 8
     },
     "인천": {
       "returned": 400,
-      "total": 801,
+      "total": 918,
       "processedPages": 8
     }
   },
@@ -5237,6 +5237,248 @@
       ]
     },
     {
+      "id": "court-B000211|2023타경54126|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2023타경54126",
+      "itemNo": "1",
+      "address": "서울특별시 광진구 중곡동 649-11",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 284000000,
+      "minimumWon": 145408000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20110",
+      "components": [
+        {
+          "address": "서울특별시 광진구 중곡동 649-11",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20110"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2023타경55297|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2023타경55297",
+      "itemNo": "1",
+      "address": "서울특별시 송파구 거여동 654",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 1570000000,
+      "minimumWon": 1256000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20104",
+      "components": [
+        {
+          "address": "서울특별시 송파구 거여동 654",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20104"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2023타경58135|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2023타경58135",
+      "itemNo": "1",
+      "address": "서울특별시 송파구 송파동 183-1",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 360000000,
+      "minimumWon": 8106000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "서울특별시 송파구 송파동 183-1",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2023타경58401|3",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2023타경58401",
+      "itemNo": "3",
+      "address": "서울특별시 송파구 가락동 34-7",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 2245936080,
+      "minimumWon": 1437399000,
+      "largeCode": null,
+      "mediumCode": null,
+      "smallCode": null,
+      "components": [
+        {
+          "address": "서울특별시 송파구 가락동 34-7",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10108"
+        },
+        {
+          "address": "서울특별시 송파구 가락동 34-7",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20109"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2023타경58401|5",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2023타경58401",
+      "itemNo": "5",
+      "address": "서울특별시 송파구 가락동 31-5",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 2707787060,
+      "minimumWon": 1732984000,
+      "largeCode": null,
+      "mediumCode": null,
+      "smallCode": null,
+      "components": [
+        {
+          "address": "서울특별시 송파구 가락동 31-5",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10108"
+        },
+        {
+          "address": "서울특별시 송파구 가락동 31-5",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20102"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2023타경58401|14",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2023타경58401",
+      "itemNo": "14",
+      "address": "서울특별시 송파구 가락동 35-9",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 236000000,
+      "minimumWon": 151040000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "서울특별시 송파구 가락동 35-9",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2023타경58401|15",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2023타경58401",
+      "itemNo": "15",
+      "address": "서울특별시 송파구 가락동 35-9",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 196000000,
+      "minimumWon": 125440000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "서울특별시 송파구 가락동 35-9",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2023타경58401|16",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2023타경58401",
+      "itemNo": "16",
+      "address": "서울특별시 송파구 가락동 35-9",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 353500000,
+      "minimumWon": 226240000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "서울특별시 송파구 가락동 35-9",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2023타경58401|17",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2023타경58401",
+      "itemNo": "17",
+      "address": "서울특별시 송파구 가락동 35-9",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 345500000,
+      "minimumWon": 221120000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "서울특별시 송파구 가락동 35-9",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2023타경58401|18",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2023타경58401",
+      "itemNo": "18",
+      "address": "서울특별시 송파구 가락동 35-9",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 345500000,
+      "minimumWon": 221120000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "서울특별시 송파구 가락동 35-9",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
       "id": "court-B000211|2023타경60534|1",
       "region": "서울",
       "courtCode": "B000211",
@@ -5256,6 +5498,81 @@
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20104"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2023타경61964|3",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2023타경61964",
+      "itemNo": "3",
+      "address": "서울특별시 광진구 구의동 201-11",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 150000000,
+      "minimumWon": 16106000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "서울특별시 광진구 구의동 201-11",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2024타경454|4",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2024타경454",
+      "itemNo": "4",
+      "address": "서울특별시 광진구 중곡동 649-11",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 323000000,
+      "minimumWon": 258400000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20110",
+      "components": [
+        {
+          "address": "서울특별시 광진구 중곡동 649-11",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20110"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2024타경898|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2024타경898",
+      "itemNo": "1",
+      "address": "서울특별시 강동구 천호동 453-19",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 1020100000,
+      "minimumWon": 417833000,
+      "largeCode": null,
+      "mediumCode": null,
+      "smallCode": null,
+      "components": [
+        {
+          "address": "서울특별시 강동구 천호동 453-19",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21105"
+        },
+        {
+          "address": "서울특별시 강동구 천호동 453-19",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21104"
         }
       ]
     },
@@ -5329,6 +5646,52 @@
       ]
     },
     {
+      "id": "court-B000211|2024타경50572|2",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2024타경50572",
+      "itemNo": "2",
+      "address": "서울특별시 광진구 화양동 94-13",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 242000000,
+      "minimumWon": 79298000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20110",
+      "components": [
+        {
+          "address": "서울특별시 광진구 화양동 94-13",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20110"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2024타경51056|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2024타경51056",
+      "itemNo": "1",
+      "address": "서울특별시 광진구 중곡동 147-15",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 237800000,
+      "minimumWon": 237800000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "서울특별시 광진구 중곡동 147-15",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
       "id": "court-B000211|2024타경51674|1",
       "region": "서울",
       "courtCode": "B000211",
@@ -5394,6 +5757,167 @@
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2024타경54116|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2024타경54116",
+      "itemNo": "1",
+      "address": "서울특별시 송파구 송파동 85",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 1280000000,
+      "minimumWon": 655360000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "서울특별시 송파구 송파동 85",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2024타경56150|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2024타경56150",
+      "itemNo": "1",
+      "address": "서울특별시 강동구 길동 산25-13",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 6247980000,
+      "minimumWon": 2559173000,
+      "largeCode": "10000",
+      "mediumCode": "10100",
+      "smallCode": "10105",
+      "components": [
+        {
+          "address": "서울특별시 강동구 길동 산25-13",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10105"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2024타경56259|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2024타경56259",
+      "itemNo": "1",
+      "address": "서울특별시 강동구 천호동 453-19",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 20900000,
+      "minimumWon": 4383000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "서울특별시 강동구 천호동 453-19",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2024타경56259|4",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2024타경56259",
+      "itemNo": "4",
+      "address": "서울특별시 강동구 천호동 453-19",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 34800000,
+      "minimumWon": 7298000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "서울특별시 강동구 천호동 453-19",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2024타경56259|5",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2024타경56259",
+      "itemNo": "5",
+      "address": "서울특별시 강동구 천호동 453-19",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 16500000,
+      "minimumWon": 3460000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "서울특별시 강동구 천호동 453-19",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2024타경57375|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2024타경57375",
+      "itemNo": "1",
+      "address": "서울특별시 강동구 길동 388-7",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 155000000,
+      "minimumWon": 8521000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20110",
+      "components": [
+        {
+          "address": "서울특별시 강동구 길동 388-7",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20110"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2024타경59975|2",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2024타경59975",
+      "itemNo": "2",
+      "address": "서울특별시 송파구 거여동 178-37",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 1264400000,
+      "minimumWon": 647373000,
+      "largeCode": "10000",
+      "mediumCode": "10100",
+      "smallCode": "10108",
+      "components": [
+        {
+          "address": "서울특별시 송파구 거여동 178-37",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10108"
         }
       ]
     },
@@ -5467,6 +5991,75 @@
       ]
     },
     {
+      "id": "court-B000211|2024타경61633|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2024타경61633",
+      "itemNo": "1",
+      "address": "서울특별시 송파구 문정동 108-14",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 289730000,
+      "minimumWon": 289730000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "서울특별시 송파구 문정동 108-14",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2024타경61633|2",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2024타경61633",
+      "itemNo": "2",
+      "address": "서울특별시 송파구 문정동 8-17",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 421632000,
+      "minimumWon": 421632000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "서울특별시 송파구 문정동 8-17",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2024타경63158|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2024타경63158",
+      "itemNo": "1",
+      "address": "서울특별시 송파구 오금동 37-2",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 391915000,
+      "minimumWon": 52602000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "서울특별시 송파구 오금동 37-2",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
       "id": "court-B000211|2024타경63530|1",
       "region": "서울",
       "courtCode": "B000211",
@@ -5513,6 +6106,29 @@
       ]
     },
     {
+      "id": "court-B000211|2024타경63660|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2024타경63660",
+      "itemNo": "1",
+      "address": "서울특별시 강동구 천호동 165-12",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 332000000,
+      "minimumWon": 44561000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "서울특별시 강동구 천호동 165-12",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
       "id": "court-B000211|2024타경63813|1",
       "region": "서울",
       "courtCode": "B000211",
@@ -5532,6 +6148,29 @@
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20105"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2024타경63899|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2024타경63899",
+      "itemNo": "1",
+      "address": "서울특별시 강동구 성내동 548-4",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 225000000,
+      "minimumWon": 180000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "서울특별시 강동구 성내동 548-4",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
         }
       ]
     },
@@ -5605,6 +6244,29 @@
       ]
     },
     {
+      "id": "court-B000211|2024타경65208|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2024타경65208",
+      "itemNo": "1",
+      "address": "서울특별시 강동구 길동 415-16",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 127000000,
+      "minimumWon": 21307000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "서울특별시 강동구 길동 415-16",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
       "id": "court-B000211|2025타경48|1",
       "region": "서울",
       "courtCode": "B000211",
@@ -5624,6 +6286,29 @@
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20110"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2025타경260|3",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2025타경260",
+      "itemNo": "3",
+      "address": "서울특별시 광진구 중곡동 288-26",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 636650000,
+      "minimumWon": 260772000,
+      "largeCode": "10000",
+      "mediumCode": "10100",
+      "smallCode": "10114",
+      "components": [
+        {
+          "address": "서울특별시 광진구 중곡동 288-26",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10114"
         }
       ]
     },
@@ -5657,6 +6342,98 @@
       ]
     },
     {
+      "id": "court-B000211|2025타경293|4",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2025타경293",
+      "itemNo": "4",
+      "address": "서울특별시 강동구 길동 150-1",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 349000000,
+      "minimumWon": 142950000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "서울특별시 강동구 길동 150-1",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2025타경293|5",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2025타경293",
+      "itemNo": "5",
+      "address": "서울특별시 강동구 길동 150-1",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 113000000,
+      "minimumWon": 46285000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "서울특별시 강동구 길동 150-1",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2025타경293|7",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2025타경293",
+      "itemNo": "7",
+      "address": "서울특별시 강동구 길동 150-1",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 449000000,
+      "minimumWon": 183910000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "서울특별시 강동구 길동 150-1",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2025타경313|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2025타경313",
+      "itemNo": "1",
+      "address": "서울특별시 송파구 석촌동 256",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 376000000,
+      "minimumWon": 240640000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "서울특별시 송파구 석촌동 256",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
       "id": "court-B000211|2025타경340|1",
       "region": "서울",
       "courtCode": "B000211",
@@ -5680,6 +6457,121 @@
       ]
     },
     {
+      "id": "court-B000211|2025타경344|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2025타경344",
+      "itemNo": "1",
+      "address": "서울특별시 강동구 길동 394-4",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 216000000,
+      "minimumWon": 110592000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "서울특별시 강동구 길동 394-4",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2025타경344|3",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2025타경344",
+      "itemNo": "3",
+      "address": "서울특별시 강동구 길동 394-4",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 222000000,
+      "minimumWon": 113664000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "서울특별시 강동구 길동 394-4",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2025타경344|6",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2025타경344",
+      "itemNo": "6",
+      "address": "서울특별시 강동구 길동 394-4",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 220600000,
+      "minimumWon": 112947000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "서울특별시 강동구 길동 394-4",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2025타경344|8",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2025타경344",
+      "itemNo": "8",
+      "address": "서울특별시 강동구 길동 394-4",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 179000000,
+      "minimumWon": 114560000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "서울특별시 강동구 길동 394-4",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2025타경344|11",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2025타경344",
+      "itemNo": "11",
+      "address": "서울특별시 강동구 길동 394-4",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 424000000,
+      "minimumWon": 173670000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "서울특별시 강동구 길동 394-4",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
       "id": "court-B000211|2025타경348|1",
       "region": "서울",
       "courtCode": "B000211",
@@ -5696,6 +6588,52 @@
       "components": [
         {
           "address": "서울특별시 강동구 암사동 484-9",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2025타경354|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2025타경354",
+      "itemNo": "1",
+      "address": "서울특별시 강동구 길동 382-1",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 276000000,
+      "minimumWon": 276000000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "서울특별시 강동구 길동 382-1",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2025타경373|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2025타경373",
+      "itemNo": "1",
+      "address": "서울특별시 광진구 중곡동 130-11",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 417000000,
+      "minimumWon": 266880000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "서울특별시 광진구 중곡동 130-11",
           "largeCode": "20000",
           "mediumCode": "21100",
           "smallCode": "21101"
@@ -5807,6 +6745,52 @@
       ]
     },
     {
+      "id": "court-B000211|2025타경400|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2025타경400",
+      "itemNo": "1",
+      "address": "서울특별시 강동구 둔촌동 586-1",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 2157600000,
+      "minimumWon": 707002000,
+      "largeCode": "10000",
+      "mediumCode": "10100",
+      "smallCode": "10108",
+      "components": [
+        {
+          "address": "서울특별시 강동구 둔촌동 586-1",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10108"
+        }
+      ]
+    },
+    {
+      "id": "court-B000211|2025타경406|1",
+      "region": "서울",
+      "courtCode": "B000211",
+      "courtName": "서울동부지방법원",
+      "caseNo": "2025타경406",
+      "itemNo": "1",
+      "address": "서울특별시 송파구 방이동 51-2",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 182000000,
+      "minimumWon": 145600000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20110",
+      "components": [
+        {
+          "address": "서울특별시 송파구 방이동 51-2",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20110"
+        }
+      ]
+    },
+    {
       "id": "court-B000211|2025타경444|1",
       "region": "서울",
       "courtCode": "B000211",
@@ -5832,1974 +6816,6 @@
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20102"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경455|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경455",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 방이동 34",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 683000000,
-      "minimumWon": 546400000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 송파구 방이동 34",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경466|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경466",
-      "itemNo": "1",
-      "address": "서울특별시 광진구 구의동 65-3",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 1819140610,
-      "minimumWon": 1819140610,
-      "largeCode": null,
-      "mediumCode": null,
-      "smallCode": null,
-      "components": [
-        {
-          "address": "서울특별시 광진구 구의동 65-3",
-          "largeCode": "10000",
-          "mediumCode": "10100",
-          "smallCode": "10108"
-        },
-        {
-          "address": "서울특별시 광진구 구의동 65-3",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20111"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경50326|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경50326",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 길동 382-1",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 338000000,
-      "minimumWon": 270400000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 강동구 길동 382-1",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51003|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51003",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 오금동 618-3",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 806000000,
-      "minimumWon": 412672000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21101",
-      "components": [
-        {
-          "address": "서울특별시 송파구 오금동 618-3",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51062|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51062",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 문정동 52-2",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 3423011500,
-      "minimumWon": 3423011500,
-      "largeCode": null,
-      "mediumCode": null,
-      "smallCode": null,
-      "components": [
-        {
-          "address": "서울특별시 송파구 문정동 52-2",
-          "largeCode": "10000",
-          "mediumCode": "10100",
-          "smallCode": "10108"
-        },
-        {
-          "address": "서울특별시 송파구 문정동 52-2",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51205|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51205",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 문정동 80-8",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 340000000,
-      "minimumWon": 217600000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 송파구 문정동 80-8",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51240|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51240",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 방이동 28-2",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 1134000000,
-      "minimumWon": 725760000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21101",
-      "components": [
-        {
-          "address": "서울특별시 송파구 방이동 28-2",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51302|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51302",
-      "itemNo": "1",
-      "address": "서울특별시 광진구 구의동 201-11",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 166000000,
-      "minimumWon": 54395000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 광진구 구의동 201-11",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51443|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51443",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 문정동 93-5",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 285000000,
-      "minimumWon": 93389000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 송파구 문정동 93-5",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51477|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51477",
-      "itemNo": "1",
-      "address": "서울특별시 광진구 중곡동 158-31",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 342000000,
-      "minimumWon": 218880000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 광진구 중곡동 158-31",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51531|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51531",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 암사동 513-39",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 233000000,
-      "minimumWon": 76350000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 강동구 암사동 513-39",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51532|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51532",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 천호동 452-6",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 167000000,
-      "minimumWon": 106880000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 강동구 천호동 452-6",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51549|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51549",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 가락동 98",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 148000000,
-      "minimumWon": 94720000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 송파구 가락동 98",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51576|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51576",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 천호동 167-108",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 263000000,
-      "minimumWon": 107725000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 강동구 천호동 167-108",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51578|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51578",
-      "itemNo": "1",
-      "address": "서울특별시 성동구 사근동 230-1",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 275000000,
-      "minimumWon": 176000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 성동구 사근동 230-1",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51596|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51596",
-      "itemNo": "1",
-      "address": "서울특별시 광진구 중곡동 133-1",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 339000000,
-      "minimumWon": 138854000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21101",
-      "components": [
-        {
-          "address": "서울특별시 광진구 중곡동 133-1",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51599|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51599",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 거여동 549-6",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 946114400,
-      "minimumWon": 946114400,
-      "largeCode": null,
-      "mediumCode": null,
-      "smallCode": null,
-      "components": [
-        {
-          "address": "서울특별시 송파구 거여동 549-6",
-          "largeCode": "10000",
-          "mediumCode": "10100",
-          "smallCode": "10108"
-        },
-        {
-          "address": "서울특별시 송파구 거여동 549-6",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20102"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51619|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51619",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 풍납동 260",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 881000000,
-      "minimumWon": 704800000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20104",
-      "components": [
-        {
-          "address": "서울특별시 송파구 풍납동 260",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51621|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51621",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 길동 350-3",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 335000000,
-      "minimumWon": 137216000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 강동구 길동 350-3",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51642|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51642",
-      "itemNo": "1",
-      "address": "서울특별시 성동구 용답동 234",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 331000000,
-      "minimumWon": 264800000,
-      "largeCode": null,
-      "mediumCode": null,
-      "smallCode": null,
-      "components": [
-        {
-          "address": "서울특별시 성동구 용답동 234",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        },
-        {
-          "address": "서울특별시 성동구 용답동 234",
-          "largeCode": "10000",
-          "mediumCode": "10100",
-          "smallCode": "10108"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51687|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51687",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 거여동 5-7",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 306000000,
-      "minimumWon": 195840000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 송파구 거여동 5-7",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51701|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51701",
-      "itemNo": "1",
-      "address": "서울특별시 광진구 구의동 207-32",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 434000000,
-      "minimumWon": 347200000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 광진구 구의동 207-32",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51701|2",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51701",
-      "itemNo": "2",
-      "address": "서울특별시 광진구 구의동 207-32",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 320000000,
-      "minimumWon": 256000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 광진구 구의동 207-32",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51701|3",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51701",
-      "itemNo": "3",
-      "address": "서울특별시 광진구 구의동 207-32",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 274000000,
-      "minimumWon": 274000000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21101",
-      "components": [
-        {
-          "address": "서울특별시 광진구 구의동 207-32",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51751|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51751",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 가락동 111-11",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 164880000,
-      "minimumWon": 67534000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 송파구 가락동 111-11",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51754|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51754",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 암사동 483-44",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 202720000,
-      "minimumWon": 129741000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 강동구 암사동 483-44",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51832|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51832",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 문정동 618",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 204000000,
-      "minimumWon": 204000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 송파구 문정동 618",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51834|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51834",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 문정동 622",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 202000000,
-      "minimumWon": 202000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 송파구 문정동 622",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51846|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51846",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 길동 456-3",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 124000000,
-      "minimumWon": 124000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 강동구 길동 456-3",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51857|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51857",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 오금동 33-14",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 154000000,
-      "minimumWon": 154000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 송파구 오금동 33-14",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51862|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51862",
-      "itemNo": "1",
-      "address": "서울특별시 광진구 중곡동 158-31",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 293000000,
-      "minimumWon": 150016000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 광진구 중곡동 158-31",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51864|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51864",
-      "itemNo": "1",
-      "address": "서울특별시 성동구 사근동 230-1",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 281000000,
-      "minimumWon": 179840000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 성동구 사근동 230-1",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51884|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51884",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 길동 414-5",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 607000000,
-      "minimumWon": 310784000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20104",
-      "components": [
-        {
-          "address": "서울특별시 강동구 길동 414-5",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51958|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51958",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 암사동 422-7",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 546000000,
-      "minimumWon": 349440000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 강동구 암사동 422-7",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51958|2",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51958",
-      "itemNo": "2",
-      "address": "서울특별시 강동구 암사동 422-7",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 632000000,
-      "minimumWon": 404480000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 강동구 암사동 422-7",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51958|3",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51958",
-      "itemNo": "3",
-      "address": "서울특별시 강동구 암사동 422-7",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 546000000,
-      "minimumWon": 349440000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 강동구 암사동 422-7",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51958|4",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51958",
-      "itemNo": "4",
-      "address": "서울특별시 강동구 암사동 422-7",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 632000000,
-      "minimumWon": 404480000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 강동구 암사동 422-7",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51958|6",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51958",
-      "itemNo": "6",
-      "address": "서울특별시 강동구 암사동 422-7",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 584000000,
-      "minimumWon": 373760000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 강동구 암사동 422-7",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51960|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51960",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 길동 415-16",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 123000000,
-      "minimumWon": 98400000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20104",
-      "components": [
-        {
-          "address": "서울특별시 강동구 길동 415-16",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경51998|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경51998",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 천호동 167-73",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 215000000,
-      "minimumWon": 172000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 강동구 천호동 167-73",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52010|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52010",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 둔촌동 425-15",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 130000000,
-      "minimumWon": 104000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 강동구 둔촌동 425-15",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52027|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52027",
-      "itemNo": "1",
-      "address": "서울특별시 광진구 중곡동 180-2",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 637000000,
-      "minimumWon": 407680000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20105",
-      "components": [
-        {
-          "address": "서울특별시 광진구 중곡동 180-2",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20105"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52054|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52054",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 방이동 113",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 417000000,
-      "minimumWon": 333600000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 송파구 방이동 113",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52054|2",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52054",
-      "itemNo": "2",
-      "address": "서울특별시 송파구 방이동 113",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 612000000,
-      "minimumWon": 489600000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 송파구 방이동 113",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52054|3",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52054",
-      "itemNo": "3",
-      "address": "서울특별시 송파구 방이동 113",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 1080000000,
-      "minimumWon": 864000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 송파구 방이동 113",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52066|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52066",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 천호동 330-4",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 275000000,
-      "minimumWon": 220000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 강동구 천호동 330-4",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52068|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52068",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 천호동 167-73",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 217000000,
-      "minimumWon": 173600000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 강동구 천호동 167-73",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52074|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52074",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 천호동 166-59",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 142000000,
-      "minimumWon": 90880000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 강동구 천호동 166-59",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52077|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52077",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 문정동 634",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 72000000,
-      "minimumWon": 57600000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21104",
-      "components": [
-        {
-          "address": "서울특별시 송파구 문정동 634",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52077|2",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52077",
-      "itemNo": "2",
-      "address": "서울특별시 송파구 문정동 634",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 65000000,
-      "minimumWon": 52000000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21104",
-      "components": [
-        {
-          "address": "서울특별시 송파구 문정동 634",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52077|3",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52077",
-      "itemNo": "3",
-      "address": "서울특별시 송파구 문정동 634",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 58000000,
-      "minimumWon": 46400000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21104",
-      "components": [
-        {
-          "address": "서울특별시 송파구 문정동 634",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52077|4",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52077",
-      "itemNo": "4",
-      "address": "서울특별시 송파구 문정동 634",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 70000000,
-      "minimumWon": 56000000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21104",
-      "components": [
-        {
-          "address": "서울특별시 송파구 문정동 634",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52077|5",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52077",
-      "itemNo": "5",
-      "address": "서울특별시 송파구 문정동 634",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 63000000,
-      "minimumWon": 50400000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21104",
-      "components": [
-        {
-          "address": "서울특별시 송파구 문정동 634",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52077|6",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52077",
-      "itemNo": "6",
-      "address": "서울특별시 송파구 문정동 634",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 55000000,
-      "minimumWon": 44000000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21104",
-      "components": [
-        {
-          "address": "서울특별시 송파구 문정동 634",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52090|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52090",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 성내동 548-4",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 240000000,
-      "minimumWon": 192000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 강동구 성내동 548-4",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52098|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52098",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 문정동 618",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 490000000,
-      "minimumWon": 392000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 송파구 문정동 618",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52107|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52107",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 천호동 135-11",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 1112745200,
-      "minimumWon": 712157000,
-      "largeCode": null,
-      "mediumCode": null,
-      "smallCode": null,
-      "components": [
-        {
-          "address": "서울특별시 강동구 천호동 135-11",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20101"
-        },
-        {
-          "address": "서울특별시 강동구 천호동 135-11",
-          "largeCode": "10000",
-          "mediumCode": "10100",
-          "smallCode": "10108"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52114|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52114",
-      "itemNo": "1",
-      "address": "서울특별시 성동구 마장동 506-1",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 311000000,
-      "minimumWon": 311000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 성동구 마장동 506-1",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52120|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52120",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 천호동 163-21",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 433000000,
-      "minimumWon": 346400000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 강동구 천호동 163-21",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52120|2",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52120",
-      "itemNo": "2",
-      "address": "서울특별시 강동구 성내동 548-4",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 231000000,
-      "minimumWon": 184800000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 강동구 성내동 548-4",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52133|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52133",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 성내동 548-4",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 234000000,
-      "minimumWon": 187200000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 강동구 성내동 548-4",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52148|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52148",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 성내동 548-4",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 233000000,
-      "minimumWon": 186400000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20104",
-      "components": [
-        {
-          "address": "서울특별시 강동구 성내동 548-4",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52165|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52165",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 천호동 167-157",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 345000000,
-      "minimumWon": 276000000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21111",
-      "components": [
-        {
-          "address": "서울특별시 강동구 천호동 167-157",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21111"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52190|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52190",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 석촌동 291-7",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 332800000,
-      "minimumWon": 266240000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 송파구 석촌동 291-7",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52224|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52224",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 문정동 622",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 202000000,
-      "minimumWon": 161600000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 송파구 문정동 622",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52264|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52264",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 암사동 458-81",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 146376000,
-      "minimumWon": 146376000,
-      "largeCode": "10000",
-      "mediumCode": "10100",
-      "smallCode": "10114",
-      "components": [
-        {
-          "address": "서울특별시 강동구 암사동 458-81",
-          "largeCode": "10000",
-          "mediumCode": "10100",
-          "smallCode": "10114"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52279|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52279",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 강일동 675-3",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 108000000,
-      "minimumWon": 108000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 강동구 강일동 675-3",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52282|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52282",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 문정동 618",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 200000000,
-      "minimumWon": 200000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 송파구 문정동 618",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52286|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52286",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 문정동 624",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 229000000,
-      "minimumWon": 183200000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 송파구 문정동 624",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52309|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52309",
-      "itemNo": "1",
-      "address": "서울특별시 성동구 용답동 238-12",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 150000000,
-      "minimumWon": 150000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 성동구 용답동 238-12",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52313|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52313",
-      "itemNo": "1",
-      "address": "서울특별시 광진구 구의동 211-49",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 2024417020,
-      "minimumWon": 2024417020,
-      "largeCode": null,
-      "mediumCode": null,
-      "smallCode": null,
-      "components": [
-        {
-          "address": "서울특별시 광진구 구의동 211-49",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20102"
-        },
-        {
-          "address": "서울특별시 광진구 구의동 211-49",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20198"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52331|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52331",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 명일동 47-12",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 1225000000,
-      "minimumWon": 1225000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20104",
-      "components": [
-        {
-          "address": "서울특별시 강동구 명일동 47-12",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52334|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52334",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 문정동 618",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 214000000,
-      "minimumWon": 214000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 송파구 문정동 618",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52343|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52343",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 천호동 167-17",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 175000000,
-      "minimumWon": 112000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 강동구 천호동 167-17",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52353|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52353",
-      "itemNo": "1",
-      "address": "서울특별시 광진구 광장동 582",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 2520000000,
-      "minimumWon": 2520000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20104",
-      "components": [
-        {
-          "address": "서울특별시 광진구 광장동 582",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52354|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52354",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 길동 343-2",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 84000000,
-      "minimumWon": 53760000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20104",
-      "components": [
-        {
-          "address": "서울특별시 강동구 길동 343-2",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52356|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52356",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 방이동 43",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 179000000,
-      "minimumWon": 179000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 송파구 방이동 43",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52362|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52362",
-      "itemNo": "1",
-      "address": "서울특별시 광진구 구의동 224-35",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 279000000,
-      "minimumWon": 279000000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21101",
-      "components": [
-        {
-          "address": "서울특별시 광진구 구의동 224-35",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52364|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52364",
-      "itemNo": "1",
-      "address": "서울특별시 송파구 오금동 85-3",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 213610000,
-      "minimumWon": 213610000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 송파구 오금동 85-3",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52377|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52377",
-      "itemNo": "1",
-      "address": "서울특별시 광진구 중곡동 158-31",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 334000000,
-      "minimumWon": 334000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 광진구 중곡동 158-31",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52391|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52391",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 명일동 312-165",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 857000000,
-      "minimumWon": 857000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20104",
-      "components": [
-        {
-          "address": "서울특별시 강동구 명일동 312-165",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52417|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52417",
-      "itemNo": "1",
-      "address": "서울특별시 강동구 암사동 481-7",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 294000000,
-      "minimumWon": 188160000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 강동구 암사동 481-7",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52419|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52419",
-      "itemNo": "1",
-      "address": "서울특별시 성동구 성수동1가 72-69",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 263000000,
-      "minimumWon": 263000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "서울특별시 성동구 성수동1가 72-69",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000211|2025타경52443|1",
-      "region": "서울",
-      "courtCode": "B000211",
-      "courtName": "서울동부지방법원",
-      "caseNo": "2025타경52443",
-      "itemNo": "1",
-      "address": "서울특별시 광진구 중곡동 605-4",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 503000000,
-      "minimumWon": 503000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "서울특별시 광진구 중곡동 605-4",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
         }
       ]
     },
@@ -12442,6 +11458,35 @@
       ]
     },
     {
+      "id": "court-B000240|2023타경17682|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2023타경17682",
+      "itemNo": "1",
+      "address": "인천광역시 서구 가좌동 143-66",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 259912560,
+      "minimumWon": 89149000,
+      "largeCode": null,
+      "mediumCode": null,
+      "smallCode": null,
+      "components": [
+        {
+          "address": "인천광역시 서구 가좌동 143-66",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10108"
+        },
+        {
+          "address": "인천광역시 서구 가좌동 143-66",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20101"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2023타경505844|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -12754,6 +11799,29 @@
       ]
     },
     {
+      "id": "court-B000240|2024타경7354|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2024타경7354",
+      "itemNo": "1",
+      "address": "인천광역시 부평구 청천동 424-9",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 1100000000,
+      "minimumWon": 539000000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "인천광역시 부평구 청천동 424-9",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2024타경10817|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -12964,6 +12032,82 @@
       ]
     },
     {
+      "id": "court-B000240|2024타경14512|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2024타경14512",
+      "itemNo": "1",
+      "address": "인천광역시 미추홀구 학익동 306-374",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 930685440,
+      "minimumWon": 930685440,
+      "largeCode": null,
+      "mediumCode": null,
+      "smallCode": null,
+      "components": [
+        {
+          "address": "인천광역시 미추홀구 학익동 306-374",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10108"
+        },
+        {
+          "address": "인천광역시 미추홀구 학익동 306-375",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10114"
+        },
+        {
+          "address": "인천광역시 미추홀구 학익동 306-376",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10114"
+        },
+        {
+          "address": "인천광역시 미추홀구 용현동 189-49",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10114"
+        },
+        {
+          "address": "인천광역시 미추홀구 용현동 189-5",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10108"
+        },
+        {
+          "address": "인천광역시 미추홀구 용현동 189-5",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21108"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2024타경15003|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2024타경15003",
+      "itemNo": "1",
+      "address": "인천광역시 중구 항동7가 49-33",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 167000000,
+      "minimumWon": 81830000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21104",
+      "components": [
+        {
+          "address": "인천광역시 중구 항동7가 49-33",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21104"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2024타경16655|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -13105,6 +12249,29 @@
           "largeCode": "10000",
           "mediumCode": "10100",
           "smallCode": "10108"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2024타경517721|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2024타경517721",
+      "itemNo": "1",
+      "address": "인천광역시 미추홀구 학익동 306-300",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 88000000,
+      "minimumWon": 88000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 미추홀구 학익동 306-300",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
         }
       ]
     },
@@ -13431,6 +12598,29 @@
       ]
     },
     {
+      "id": "court-B000240|2024타경535354|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2024타경535354",
+      "itemNo": "1",
+      "address": "인천광역시 남동구 논현동 563-3",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 215000000,
+      "minimumWon": 215000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20104",
+      "components": [
+        {
+          "address": "인천광역시 남동구 논현동 563-3",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20104"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2024타경536104|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -13584,6 +12774,29 @@
       ]
     },
     {
+      "id": "court-B000240|2024타경548749|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2024타경548749",
+      "itemNo": "1",
+      "address": "인천광역시 미추홀구 주안동 25-34",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 75000000,
+      "minimumWon": 4324000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20110",
+      "components": [
+        {
+          "address": "인천광역시 미추홀구 주안동 25-34",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20110"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2024타경550896|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -13646,6 +12859,29 @@
       "components": [
         {
           "address": "인천광역시 서구 마전동 1129-23",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2024타경556078|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2024타경556078",
+      "itemNo": "1",
+      "address": "인천광역시 계양구 동양동 621-4",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 115000000,
+      "minimumWon": 27612000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 계양구 동양동 621-4",
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20106"
@@ -13941,6 +13177,29 @@
       ]
     },
     {
+      "id": "court-B000240|2024타경566440|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2024타경566440",
+      "itemNo": "1",
+      "address": "인천광역시 서구 검암동 513-6",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 121000000,
+      "minimumWon": 121000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 서구 검암동 513-6",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2024타경568439|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -14012,6 +13271,52 @@
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2024타경568569|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2024타경568569",
+      "itemNo": "1",
+      "address": "인천광역시 서구 금곡동 86-5",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 99300000,
+      "minimumWon": 48657000,
+      "largeCode": "10000",
+      "mediumCode": "10100",
+      "smallCode": "10105",
+      "components": [
+        {
+          "address": "인천광역시 서구 금곡동 86-5",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10105"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2024타경570807|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2024타경570807",
+      "itemNo": "1",
+      "address": "인천광역시 부평구 부평동 505-1",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 157480000,
+      "minimumWon": 37811000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20104",
+      "components": [
+        {
+          "address": "인천광역시 부평구 부평동 505-1",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20104"
         }
       ]
     },
@@ -14155,6 +13460,29 @@
       ]
     },
     {
+      "id": "court-B000240|2024타경575352|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2024타경575352",
+      "itemNo": "1",
+      "address": "인천광역시 서구 백석동 한들구역1블록1로트",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 448000000,
+      "minimumWon": 448000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20104",
+      "components": [
+        {
+          "address": "인천광역시 서구 백석동 한들구역1블록1로트",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20104"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2024타경575635|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -14174,6 +13502,29 @@
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20110"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2024타경577051|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2024타경577051",
+      "itemNo": "1",
+      "address": "인천광역시 미추홀구 숭의동 146-4",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 203000000,
+      "minimumWon": 48740000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20104",
+      "components": [
+        {
+          "address": "인천광역시 미추홀구 숭의동 146-4",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20104"
         }
       ]
     },
@@ -14201,6 +13552,29 @@
       ]
     },
     {
+      "id": "court-B000240|2024타경578542|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2024타경578542",
+      "itemNo": "1",
+      "address": "인천광역시 연수구 송도동 83",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 134000000,
+      "minimumWon": 134000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20110",
+      "components": [
+        {
+          "address": "인천광역시 연수구 송도동 83",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20110"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2024타경578641|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -14224,6 +13598,52 @@
       ]
     },
     {
+      "id": "court-B000240|2024타경581968|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2024타경581968",
+      "itemNo": "1",
+      "address": "인천광역시 연수구 청학동 450",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 365000000,
+      "minimumWon": 365000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20104",
+      "components": [
+        {
+          "address": "인천광역시 연수구 청학동 450",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20104"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2024타경582145|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2024타경582145",
+      "itemNo": "1",
+      "address": "인천광역시 서구 검암동 613-10",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 155000000,
+      "minimumWon": 53165000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 서구 검암동 613-10",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2024타경582558|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -14243,6 +13663,29 @@
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20110"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2024타경583513|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2024타경583513",
+      "itemNo": "1",
+      "address": "인천광역시 남동구 만수동 978-22",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 136000000,
+      "minimumWon": 46648000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 남동구 만수동 978-22",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
         }
       ]
     },
@@ -14289,6 +13732,98 @@
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20110"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2024타경585236|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2024타경585236",
+      "itemNo": "1",
+      "address": "인천광역시 남동구 간석동 100-1",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 268000000,
+      "minimumWon": 187600000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20110",
+      "components": [
+        {
+          "address": "인천광역시 남동구 간석동 100-1",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20110"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경251|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경251",
+      "itemNo": "1",
+      "address": "인천광역시 연수구 송도동 21-65",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 1501000000,
+      "minimumWon": 514843000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "인천광역시 연수구 송도동 21-65",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경748|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경748",
+      "itemNo": "1",
+      "address": "인천광역시 서구 원창동 381-63",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 573000000,
+      "minimumWon": 196539000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "인천광역시 서구 원창동 381-63",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경748|2",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경748",
+      "itemNo": "2",
+      "address": "인천광역시 서구 원창동 381-63",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 479000000,
+      "minimumWon": 164297000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "인천광역시 서구 원창동 381-63",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
         }
       ]
     },
@@ -14483,6 +14018,29 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경936|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경936",
+      "itemNo": "1",
+      "address": "인천광역시 미추홀구 주안동 976-8",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 160000000,
+      "minimumWon": 38416000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20104",
+      "components": [
+        {
+          "address": "인천광역시 미추홀구 주안동 976-8",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20104"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경946|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -14525,6 +14083,29 @@
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20110"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경1007|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경1007",
+      "itemNo": "1",
+      "address": "인천광역시 부평구 부평동 767-93",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 105000000,
+      "minimumWon": 25211000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 부평구 부평동 767-93",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
         }
       ]
     },
@@ -14754,6 +14335,29 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경1410|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경1410",
+      "itemNo": "1",
+      "address": "인천광역시 미추홀구 학익동 401-58",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 722000000,
+      "minimumWon": 722000000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "인천광역시 미추홀구 학익동 401-58",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경1436|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -14802,6 +14406,29 @@
           "largeCode": "10000",
           "mediumCode": "10100",
           "smallCode": "10114"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경1463|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경1463",
+      "itemNo": "1",
+      "address": "인천광역시 중구 운서동 3096-3",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 460000000,
+      "minimumWon": 157780000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "인천광역시 중구 운서동 3096-3",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
         }
       ]
     },
@@ -15088,6 +14715,29 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경1571|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경1571",
+      "itemNo": "1",
+      "address": "인천광역시 부평구 부평동 655",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 208000000,
+      "minimumWon": 208000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20110",
+      "components": [
+        {
+          "address": "인천광역시 부평구 부평동 655",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20110"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경1574|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -15234,6 +14884,29 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경1616|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경1616",
+      "itemNo": "1",
+      "address": "인천광역시 남동구 구월동 1624",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 1176000000,
+      "minimumWon": 1176000000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "인천광역시 남동구 구월동 1624",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경1626|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -15280,6 +14953,29 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경1634|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경1634",
+      "itemNo": "1",
+      "address": "인천광역시 서구 마전동 981-5",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 173000000,
+      "minimumWon": 173000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20110",
+      "components": [
+        {
+          "address": "인천광역시 서구 마전동 981-5",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20110"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경1642|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -15322,6 +15018,29 @@
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20104"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경1672|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경1672",
+      "itemNo": "1",
+      "address": "인천광역시 중구 북성동1가 98-428",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 492000000,
+      "minimumWon": 492000000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "인천광역시 중구 북성동1가 98-428",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
         }
       ]
     },
@@ -15418,6 +15137,29 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경1755|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경1755",
+      "itemNo": "1",
+      "address": "인천광역시 남동구 간석동 918-5",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 130000000,
+      "minimumWon": 130000000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "인천광역시 남동구 간석동 918-5",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경1843|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -15437,6 +15179,29 @@
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20110"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경1869|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경1869",
+      "itemNo": "1",
+      "address": "인천광역시 서구 오류동 1610-1",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 1023000000,
+      "minimumWon": 1023000000,
+      "largeCode": "20000",
+      "mediumCode": "22100",
+      "smallCode": "22101",
+      "components": [
+        {
+          "address": "인천광역시 서구 오류동 1610-1",
+          "largeCode": "20000",
+          "mediumCode": "22100",
+          "smallCode": "22101"
         }
       ]
     },
@@ -15510,6 +15275,75 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경500706|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경500706",
+      "itemNo": "1",
+      "address": "인천광역시 남동구 만수동 17",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 233000000,
+      "minimumWon": 163100000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20104",
+      "components": [
+        {
+          "address": "인천광역시 남동구 만수동 17",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20104"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경500706|2",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경500706",
+      "itemNo": "2",
+      "address": "인천광역시 옹진군 덕적면 산159",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 30936000,
+      "minimumWon": 21655000,
+      "largeCode": "10000",
+      "mediumCode": "10100",
+      "smallCode": "10105",
+      "components": [
+        {
+          "address": "인천광역시 옹진군 덕적면 산159",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10105"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경500706|3",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경500706",
+      "itemNo": "3",
+      "address": "인천광역시 남동구 서창동 538",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 310000000,
+      "minimumWon": 217000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20104",
+      "components": [
+        {
+          "address": "인천광역시 남동구 서창동 538",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20104"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경501365|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -15529,6 +15363,52 @@
           "largeCode": "20000",
           "mediumCode": "21100",
           "smallCode": "21101"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경505565|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경505565",
+      "itemNo": "1",
+      "address": "인천광역시 서구 가좌동 160-27",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 52000000,
+      "minimumWon": 25480000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 서구 가좌동 160-27",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경505565|2",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경505565",
+      "itemNo": "2",
+      "address": "인천광역시 서구 가좌동 322-8",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 78000000,
+      "minimumWon": 38220000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 서구 가좌동 322-8",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
         }
       ]
     },
@@ -15561,6 +15441,29 @@
         },
         {
           "address": "인천광역시 연수구 옥련동 558",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경505688|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경505688",
+      "itemNo": "1",
+      "address": "인천광역시 서구 당하동 1030-1",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 202000000,
+      "minimumWon": 69286000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "인천광역시 서구 당하동 1030-1",
           "largeCode": "20000",
           "mediumCode": "21100",
           "smallCode": "21101"
@@ -15706,6 +15609,41 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경507377|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경507377",
+      "itemNo": "1",
+      "address": "인천광역시 옹진군 백령면 413-75",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 292383000,
+      "minimumWon": 146154000,
+      "largeCode": null,
+      "mediumCode": null,
+      "smallCode": null,
+      "components": [
+        {
+          "address": "인천광역시 옹진군 백령면 413-75",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10105"
+        },
+        {
+          "address": "인천광역시 옹진군 백령면 413-74",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10105"
+        },
+        {
+          "address": "인천광역시 옹진군 백령면 413-70",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10105"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경507383|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -15758,6 +15696,75 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경507684|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경507684",
+      "itemNo": "1",
+      "address": "인천광역시 미추홀구 학익동 692-3",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 105000000,
+      "minimumWon": 105000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 미추홀구 학익동 692-3",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경507924|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경507924",
+      "itemNo": "1",
+      "address": "인천광역시 미추홀구 주안동 1002-11",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 220000000,
+      "minimumWon": 154000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20105",
+      "components": [
+        {
+          "address": "인천광역시 미추홀구 주안동 1002-11",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20105"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경507964|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경507964",
+      "itemNo": "1",
+      "address": "인천광역시 남동구 구월동 1252",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 101000000,
+      "minimumWon": 49490000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 남동구 구월동 1252",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경508168|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -15777,6 +15784,75 @@
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20104"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경508187|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경508187",
+      "itemNo": "1",
+      "address": "인천광역시 계양구 동양동 596-3",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 370736000,
+      "minimumWon": 181661000,
+      "largeCode": "10000",
+      "mediumCode": "10100",
+      "smallCode": "10108",
+      "components": [
+        {
+          "address": "인천광역시 계양구 동양동 596-3",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10108"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경508343|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경508343",
+      "itemNo": "1",
+      "address": "인천광역시 서구 연희동 696-16",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 85000000,
+      "minimumWon": 59500000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 서구 연희동 696-16",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경508350|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경508350",
+      "itemNo": "1",
+      "address": "인천광역시 중구 운서동 3098-4",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 126000000,
+      "minimumWon": 61740000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21112",
+      "components": [
+        {
+          "address": "인천광역시 중구 운서동 3098-4",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21112"
         }
       ]
     },
@@ -15856,6 +15932,52 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경508383|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경508383",
+      "itemNo": "1",
+      "address": "인천광역시 부평구 십정동 303-20",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 164000000,
+      "minimumWon": 114800000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 부평구 십정동 303-20",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경508383|2",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경508383",
+      "itemNo": "2",
+      "address": "인천광역시 남구 문학동 338-21",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 97000000,
+      "minimumWon": 67900000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 남구 문학동 338-21",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경508420|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -15898,6 +16020,52 @@
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20104"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경508498|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경508498",
+      "itemNo": "1",
+      "address": "인천광역시 남동구 구월동 349-807",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 93000000,
+      "minimumWon": 65100000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 남동구 구월동 349-807",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경508507|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경508507",
+      "itemNo": "1",
+      "address": "인천광역시 서구 오류동 1710-8",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 1530342000,
+      "minimumWon": 749867000,
+      "largeCode": "10000",
+      "mediumCode": "10100",
+      "smallCode": "10108",
+      "components": [
+        {
+          "address": "인천광역시 서구 오류동 1710-8",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10108"
         }
       ]
     },
@@ -16115,6 +16283,29 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경508786|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경508786",
+      "itemNo": "1",
+      "address": "인천광역시 서구 석남동 195-43",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 138000000,
+      "minimumWon": 96600000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 서구 석남동 195-43",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경508875|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -16161,6 +16352,29 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경508945|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경508945",
+      "itemNo": "1",
+      "address": "인천광역시 중구 운서동 3088-8",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 733000000,
+      "minimumWon": 359170000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "인천광역시 중구 운서동 3088-8",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경508952|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -16184,6 +16398,29 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경509003|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경509003",
+      "itemNo": "1",
+      "address": "인천광역시 부평구 부평동 1002",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 531000000,
+      "minimumWon": 531000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20104",
+      "components": [
+        {
+          "address": "인천광역시 부평구 부평동 1002",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20104"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경509013|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -16200,6 +16437,52 @@
       "components": [
         {
           "address": "인천광역시 미추홀구 숭의동 8-216",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경509152|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경509152",
+      "itemNo": "1",
+      "address": "인천광역시 남동구 간석동 920-4",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 131000000,
+      "minimumWon": 91700000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20110",
+      "components": [
+        {
+          "address": "인천광역시 남동구 간석동 920-4",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20110"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경509209|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경509209",
+      "itemNo": "1",
+      "address": "인천광역시 부평구 부평동 500-8",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 81000000,
+      "minimumWon": 56700000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 부평구 부평동 500-8",
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20106"
@@ -16276,6 +16559,29 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경509376|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경509376",
+      "itemNo": "1",
+      "address": "인천광역시 동구 송림동 8-666",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 70000000,
+      "minimumWon": 49000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 동구 송림동 8-666",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경509388|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -16334,6 +16640,29 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경509426|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경509426",
+      "itemNo": "1",
+      "address": "인천광역시 서구 청라동 96-16",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 1393000000,
+      "minimumWon": 682570000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "인천광역시 서구 청라동 96-16",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경509429|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -16386,6 +16715,75 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경509531|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경509531",
+      "itemNo": "1",
+      "address": "인천광역시 미추홀구 용현동 611-50",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 64000000,
+      "minimumWon": 64000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 미추홀구 용현동 611-50",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경509652|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경509652",
+      "itemNo": "1",
+      "address": "인천광역시 중구 운서동 3098-1",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 102000000,
+      "minimumWon": 102000000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21112",
+      "components": [
+        {
+          "address": "인천광역시 중구 운서동 3098-1",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21112"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경509652|2",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경509652",
+      "itemNo": "2",
+      "address": "인천광역시 중구 운서동 3098-1",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 110000000,
+      "minimumWon": 110000000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21112",
+      "components": [
+        {
+          "address": "인천광역시 중구 운서동 3098-1",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21112"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경509748|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -16434,6 +16832,106 @@
           "largeCode": "10000",
           "mediumCode": "10100",
           "smallCode": "10101"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경509754|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경509754",
+      "itemNo": "1",
+      "address": "인천광역시 강화군 삼산면 산21",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 442891000,
+      "minimumWon": 441366000,
+      "largeCode": "10000",
+      "mediumCode": "10100",
+      "smallCode": "10105",
+      "components": [
+        {
+          "address": "인천광역시 강화군 삼산면 산21",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10105"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경509777|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경509777",
+      "itemNo": "1",
+      "address": "인천광역시 옹진군 자월면 산160-6",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 1271385000,
+      "minimumWon": 1271385000,
+      "largeCode": null,
+      "mediumCode": null,
+      "smallCode": null,
+      "components": [
+        {
+          "address": "인천광역시 옹진군 자월면 산160-6",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10105"
+        },
+        {
+          "address": "인천광역시 옹진군 자월면 산160-7",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10105"
+        },
+        {
+          "address": "인천광역시 옹진군 자월면 산160-8",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10105"
+        },
+        {
+          "address": "인천광역시 옹진군 자월면 산160-10",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10105"
+        },
+        {
+          "address": "인천광역시 옹진군 자월면 산160-11",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10105"
+        },
+        {
+          "address": "인천광역시 옹진군 자월면 산160-12",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10105"
+        },
+        {
+          "address": "인천광역시 옹진군 자월면 산160-13",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10105"
+        },
+        {
+          "address": "인천광역시 옹진군 자월면 산160-14",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10105"
+        },
+        {
+          "address": "인천광역시 옹진군 자월면 산160-5",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10105"
+        },
+        {
+          "address": "인천광역시 옹진군 자월면 산160-1",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10105"
         }
       ]
     },
@@ -16507,6 +17005,35 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경510071|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경510071",
+      "itemNo": "1",
+      "address": "인천광역시 남동구 고잔동 648-5",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 9652765640,
+      "minimumWon": 9652765640,
+      "largeCode": null,
+      "mediumCode": null,
+      "smallCode": null,
+      "components": [
+        {
+          "address": "인천광역시 남동구 고잔동 648-5",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10109"
+        },
+        {
+          "address": "인천광역시 남동구 고잔동 648-5",
+          "largeCode": "20000",
+          "mediumCode": "22100",
+          "smallCode": "22101"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경510077|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -16532,6 +17059,29 @@
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20104"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경510157|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경510157",
+      "itemNo": "1",
+      "address": "인천광역시 연수구 송도동 17-1",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 225000000,
+      "minimumWon": 157500000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20110",
+      "components": [
+        {
+          "address": "인천광역시 연수구 송도동 17-1",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20110"
         }
       ]
     },
@@ -16726,6 +17276,29 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경510589|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경510589",
+      "itemNo": "1",
+      "address": "인천광역시 미추홀구 숭의동 1-33",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 201000000,
+      "minimumWon": 201000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20110",
+      "components": [
+        {
+          "address": "인천광역시 미추홀구 숭의동 1-33",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20110"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경510597|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -16761,6 +17334,29 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경510609|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경510609",
+      "itemNo": "1",
+      "address": "인천광역시 서구 마전동 1140-3",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 148000000,
+      "minimumWon": 35535000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20110",
+      "components": [
+        {
+          "address": "인천광역시 서구 마전동 1140-3",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20110"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경510630|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -16780,6 +17376,121 @@
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20105"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경510784|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경510784",
+      "itemNo": "1",
+      "address": "인천광역시 미추홀구 숭의동 248-189",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 140000000,
+      "minimumWon": 140000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 미추홀구 숭의동 248-189",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경510784|2",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경510784",
+      "itemNo": "2",
+      "address": "인천광역시 미추홀구 숭의동 248-26",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 99000000,
+      "minimumWon": 99000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 미추홀구 숭의동 248-26",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경510784|3",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경510784",
+      "itemNo": "3",
+      "address": "인천광역시 미추홀구 숭의동 248-146",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 73000000,
+      "minimumWon": 73000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 미추홀구 숭의동 248-146",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경510784|4",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경510784",
+      "itemNo": "4",
+      "address": "인천광역시 미추홀구 숭의동 205-17",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 114000000,
+      "minimumWon": 114000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 미추홀구 숭의동 205-17",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경510784|5",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경510784",
+      "itemNo": "5",
+      "address": "인천광역시 미추홀구 숭의동 248-150",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 86000000,
+      "minimumWon": 86000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 미추홀구 숭의동 248-150",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
         }
       ]
     },
@@ -16826,6 +17537,35 @@
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경510855|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경510855",
+      "itemNo": "1",
+      "address": "인천광역시 동구 화수동 287-106",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 126000000,
+      "minimumWon": 126000000,
+      "largeCode": null,
+      "mediumCode": null,
+      "smallCode": null,
+      "components": [
+        {
+          "address": "인천광역시 동구 화수동 287-106",
+          "largeCode": "10000",
+          "mediumCode": "10100",
+          "smallCode": "10108"
+        },
+        {
+          "address": "인천광역시 동구 화수동 287-106",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20104"
         }
       ]
     },
@@ -16993,6 +17733,29 @@
           "largeCode": "20000",
           "mediumCode": "20100",
           "smallCode": "20106"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경511030|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경511030",
+      "itemNo": "1",
+      "address": "인천광역시 서구 오류동 1656-1",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 416000000,
+      "minimumWon": 416000000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "인천광역시 서구 오류동 1656-1",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
         }
       ]
     },
@@ -17509,6 +18272,29 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경511399|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경511399",
+      "itemNo": "1",
+      "address": "인천광역시 연수구 청학동 497-8",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 690000000,
+      "minimumWon": 690000000,
+      "largeCode": "20000",
+      "mediumCode": "21100",
+      "smallCode": "21101",
+      "components": [
+        {
+          "address": "인천광역시 연수구 청학동 497-8",
+          "largeCode": "20000",
+          "mediumCode": "21100",
+          "smallCode": "21101"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경511406|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -17647,6 +18433,29 @@
       ]
     },
     {
+      "id": "court-B000240|2025타경511463|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경511463",
+      "itemNo": "1",
+      "address": "인천광역시 남동구 만수동 904-33",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 100000000,
+      "minimumWon": 100000000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 남동구 만수동 904-33",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
+        }
+      ]
+    },
+    {
       "id": "court-B000240|2025타경511465|1",
       "region": "인천",
       "courtCode": "B000240",
@@ -17758,6 +18567,29 @@
           "largeCode": "20000",
           "mediumCode": "21100",
           "smallCode": "21111"
+        }
+      ]
+    },
+    {
+      "id": "court-B000240|2025타경511520|1",
+      "region": "인천",
+      "courtCode": "B000240",
+      "courtName": "인천지방법원",
+      "caseNo": "2025타경511520",
+      "itemNo": "1",
+      "address": "인천광역시 서구 경서동 756-7",
+      "saleDate": "2027-01-11",
+      "appraisalWon": 151000000,
+      "minimumWon": 105700000,
+      "largeCode": "20000",
+      "mediumCode": "20100",
+      "smallCode": "20106",
+      "components": [
+        {
+          "address": "인천광역시 서구 경서동 756-7",
+          "largeCode": "20000",
+          "mediumCode": "20100",
+          "smallCode": "20106"
         }
       ]
     },
@@ -18036,1796 +18868,25 @@
           "smallCode": "20106"
         }
       ]
-    },
-    {
-      "id": "court-B000240|2025타경511803|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경511803",
-      "itemNo": "1",
-      "address": "인천광역시 서구 가좌동 212-8",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 112000000,
-      "minimumWon": 112000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "인천광역시 서구 가좌동 212-8",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경511803|2",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경511803",
-      "itemNo": "2",
-      "address": "인천광역시 서구 가좌동 212-8",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 118000000,
-      "minimumWon": 118000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "인천광역시 서구 가좌동 212-8",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경511807|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경511807",
-      "itemNo": "1",
-      "address": "인천광역시 연수구 송도동 29-8",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 416000000,
-      "minimumWon": 203840000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21101",
-      "components": [
-        {
-          "address": "인천광역시 연수구 송도동 29-8",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경511842|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경511842",
-      "itemNo": "1",
-      "address": "인천광역시 미추홀구 숭의동 296-25",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 109000000,
-      "minimumWon": 109000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20104",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 숭의동 296-25",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경511859|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경511859",
-      "itemNo": "1",
-      "address": "인천광역시 미추홀구 도화동 985-4",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 109000000,
-      "minimumWon": 76300000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 도화동 985-4",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경511864|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경511864",
-      "itemNo": "1",
-      "address": "인천광역시 서구 경서동 755-2",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 168000000,
-      "minimumWon": 117600000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 서구 경서동 755-2",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경511915|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경511915",
-      "itemNo": "1",
-      "address": "인천광역시 서구 공촌동 307-4",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 116000000,
-      "minimumWon": 116000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 서구 공촌동 307-4",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경511946|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경511946",
-      "itemNo": "1",
-      "address": "인천광역시 남동구 장수동 776-1",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 163000000,
-      "minimumWon": 114100000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 남동구 장수동 776-1",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경511951|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경511951",
-      "itemNo": "1",
-      "address": "인천광역시 계양구 효성동 189-1",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 34000000,
-      "minimumWon": 34000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 계양구 효성동 189-1",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경511951|2",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경511951",
-      "itemNo": "2",
-      "address": "인천광역시 계양구 효성동 189-1",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 11000000,
-      "minimumWon": 11000000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21101",
-      "components": [
-        {
-          "address": "인천광역시 계양구 효성동 189-1",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경511977|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경511977",
-      "itemNo": "1",
-      "address": "인천광역시 연수구 옥련동 348-91",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 108000000,
-      "minimumWon": 108000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 연수구 옥련동 348-91",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경511994|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경511994",
-      "itemNo": "1",
-      "address": "인천광역시 미추홀구 숭의동 166-7",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 194000000,
-      "minimumWon": 135800000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 숭의동 166-7",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512028|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512028",
-      "itemNo": "1",
-      "address": "인천광역시 미추홀구 도화동 377-2",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 218000000,
-      "minimumWon": 152600000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 도화동 377-2",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512032|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512032",
-      "itemNo": "1",
-      "address": "인천광역시 서구 경서동 753-3",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 111000000,
-      "minimumWon": 77700000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 서구 경서동 753-3",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512039|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512039",
-      "itemNo": "1",
-      "address": "인천광역시 부평구 부평동 400-30",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 133000000,
-      "minimumWon": 133000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20104",
-      "components": [
-        {
-          "address": "인천광역시 부평구 부평동 400-30",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512089|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512089",
-      "itemNo": "1",
-      "address": "인천광역시 계양구 병방동 163-1",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 132000000,
-      "minimumWon": 132000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 계양구 병방동 163-1",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512093|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512093",
-      "itemNo": "1",
-      "address": "인천광역시 서구 석남동 322-79",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 115000000,
-      "minimumWon": 115000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 서구 석남동 322-79",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512098|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512098",
-      "itemNo": "1",
-      "address": "인천광역시 미추홀구 주안동 150-4",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 4090000000,
-      "minimumWon": 2004100000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21101",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 주안동 150-4",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512116|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512116",
-      "itemNo": "1",
-      "address": "인천광역시 중구 중산동 1887-2",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 470000000,
-      "minimumWon": 329000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20104",
-      "components": [
-        {
-          "address": "인천광역시 중구 중산동 1887-2",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512119|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512119",
-      "itemNo": "1",
-      "address": "인천광역시 서구 석남동 563-38",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 73000000,
-      "minimumWon": 73000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 서구 석남동 563-38",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512127|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512127",
-      "itemNo": "1",
-      "address": "인천광역시 서구 당하동 1087-10",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 116000000,
-      "minimumWon": 116000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 서구 당하동 1087-10",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512142|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512142",
-      "itemNo": "1",
-      "address": "인천광역시 부평구 십정동 180-53",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 137300000,
-      "minimumWon": 137300000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 부평구 십정동 180-53",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512174|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512174",
-      "itemNo": "1",
-      "address": "인천광역시 중구 무의동 산117",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 145951070,
-      "minimumWon": 145951070,
-      "largeCode": "10000",
-      "mediumCode": "10100",
-      "smallCode": "10105",
-      "components": [
-        {
-          "address": "인천광역시 중구 무의동 산117",
-          "largeCode": "10000",
-          "mediumCode": "10100",
-          "smallCode": "10105"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512180|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512180",
-      "itemNo": "1",
-      "address": "인천광역시 남동구 수산동 140-22",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 5256000000,
-      "minimumWon": 5256000000,
-      "largeCode": null,
-      "mediumCode": null,
-      "smallCode": null,
-      "components": [
-        {
-          "address": "인천광역시 남동구 수산동 140-22",
-          "largeCode": "10000",
-          "mediumCode": "10100",
-          "smallCode": "10101"
-        },
-        {
-          "address": "인천광역시 남동구 수산동 140-32",
-          "largeCode": "10000",
-          "mediumCode": "10100",
-          "smallCode": "10101"
-        },
-        {
-          "address": "인천광역시 남동구 수산동 140-47",
-          "largeCode": "10000",
-          "mediumCode": "10100",
-          "smallCode": "10101"
-        },
-        {
-          "address": "인천광역시 남동구 수산동 140-48",
-          "largeCode": "10000",
-          "mediumCode": "10100",
-          "smallCode": "10101"
-        },
-        {
-          "address": "인천광역시 남동구 수산동 140-49",
-          "largeCode": "10000",
-          "mediumCode": "10100",
-          "smallCode": "10101"
-        },
-        {
-          "address": "인천광역시 남동구 수산동 140-53",
-          "largeCode": "10000",
-          "mediumCode": "10100",
-          "smallCode": "10101"
-        },
-        {
-          "address": "인천광역시 남동구 수산동 140-47",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512193|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512193",
-      "itemNo": "1",
-      "address": "인천광역시 남동구 구월동 1463-2",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 280000000,
-      "minimumWon": 280000000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21101",
-      "components": [
-        {
-          "address": "인천광역시 남동구 구월동 1463-2",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512193|2",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512193",
-      "itemNo": "2",
-      "address": "인천광역시 남동구 구월동 1463-2",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 677000000,
-      "minimumWon": 677000000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21101",
-      "components": [
-        {
-          "address": "인천광역시 남동구 구월동 1463-2",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512282|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512282",
-      "itemNo": "1",
-      "address": "인천광역시 강화군 선원면 434-1",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 148140000,
-      "minimumWon": 148140000,
-      "largeCode": "10000",
-      "mediumCode": "10100",
-      "smallCode": "10101",
-      "components": [
-        {
-          "address": "인천광역시 강화군 선원면 434-1",
-          "largeCode": "10000",
-          "mediumCode": "10100",
-          "smallCode": "10101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512282|2",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512282",
-      "itemNo": "2",
-      "address": "인천광역시 강화군 선원면 434",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 238418720,
-      "minimumWon": 238418720,
-      "largeCode": null,
-      "mediumCode": null,
-      "smallCode": null,
-      "components": [
-        {
-          "address": "인천광역시 강화군 선원면 434",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20101"
-        },
-        {
-          "address": "인천광역시 강화군 선원면 434",
-          "largeCode": "10000",
-          "mediumCode": "10100",
-          "smallCode": "10108"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512302|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512302",
-      "itemNo": "1",
-      "address": "인천광역시 중구 항동7가 49-33",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 148000000,
-      "minimumWon": 148000000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21101",
-      "components": [
-        {
-          "address": "인천광역시 중구 항동7가 49-33",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512302|2",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512302",
-      "itemNo": "2",
-      "address": "인천광역시 중구 항동7가 49-33",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 148000000,
-      "minimumWon": 148000000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21101",
-      "components": [
-        {
-          "address": "인천광역시 중구 항동7가 49-33",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512352|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512352",
-      "itemNo": "1",
-      "address": "인천광역시 계양구 작전동 852-9",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 228000000,
-      "minimumWon": 228000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 계양구 작전동 852-9",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512361|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512361",
-      "itemNo": "1",
-      "address": "인천광역시 계양구 계산동 61",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 143000000,
-      "minimumWon": 143000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 계양구 계산동 61",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512364|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512364",
-      "itemNo": "1",
-      "address": "인천광역시 미추홀구 주안동 25-34",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 342000000,
-      "minimumWon": 342000000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21101",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 주안동 25-34",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512364|2",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512364",
-      "itemNo": "2",
-      "address": "인천광역시 미추홀구 주안동 25-34",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 170000000,
-      "minimumWon": 170000000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21101",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 주안동 25-34",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512364|3",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512364",
-      "itemNo": "3",
-      "address": "인천광역시 미추홀구 주안동 25-34",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 170000000,
-      "minimumWon": 170000000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21101",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 주안동 25-34",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512364|4",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512364",
-      "itemNo": "4",
-      "address": "인천광역시 미추홀구 주안동 25-34",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 106000000,
-      "minimumWon": 106000000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21101",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 주안동 25-34",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512389|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512389",
-      "itemNo": "1",
-      "address": "인천광역시 서구 마전동 1132-5",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 126000000,
-      "minimumWon": 126000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20105",
-      "components": [
-        {
-          "address": "인천광역시 서구 마전동 1132-5",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20105"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512400|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512400",
-      "itemNo": "1",
-      "address": "인천광역시 남동구 간석동 774-20",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 148000000,
-      "minimumWon": 148000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 남동구 간석동 774-20",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512402|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512402",
-      "itemNo": "1",
-      "address": "인천광역시 연수구 송도동 21-64",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 1100000000,
-      "minimumWon": 1100000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20104",
-      "components": [
-        {
-          "address": "인천광역시 연수구 송도동 21-64",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512447|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512447",
-      "itemNo": "1",
-      "address": "인천광역시 미추홀구 용현동 620-34",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 120000000,
-      "minimumWon": 84000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 용현동 620-34",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512482|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512482",
-      "itemNo": "1",
-      "address": "인천광역시 옹진군 영흥면 170-153",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 571431920,
-      "minimumWon": 571431920,
-      "largeCode": null,
-      "mediumCode": null,
-      "smallCode": null,
-      "components": [
-        {
-          "address": "인천광역시 옹진군 영흥면 170-153",
-          "largeCode": "10000",
-          "mediumCode": "10100",
-          "smallCode": "10108"
-        },
-        {
-          "address": "인천광역시 옹진군 영흥면 170-153",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21112"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512501|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512501",
-      "itemNo": "1",
-      "address": "인천광역시 미추홀구 숭의동 2-137",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 137000000,
-      "minimumWon": 137000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 숭의동 2-137",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512508|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512508",
-      "itemNo": "1",
-      "address": "인천광역시 강화군 강화읍 1007-1",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 75000000,
-      "minimumWon": 75000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20105",
-      "components": [
-        {
-          "address": "인천광역시 강화군 강화읍 1007-1",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20105"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512510|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512510",
-      "itemNo": "1",
-      "address": "인천광역시 서구 연희동 701-18",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 87000000,
-      "minimumWon": 87000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 서구 연희동 701-18",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512580|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512580",
-      "itemNo": "1",
-      "address": "인천광역시 연수구 송도동 18-1",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 336000000,
-      "minimumWon": 235200000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "인천광역시 연수구 송도동 18-1",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512587|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512587",
-      "itemNo": "1",
-      "address": "인천광역시 서구 검암동 634-7",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 160000000,
-      "minimumWon": 112000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 서구 검암동 634-7",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512600|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512600",
-      "itemNo": "1",
-      "address": "인천광역시 남동구 만수동 111-362",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 74800000,
-      "minimumWon": 74800000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 남동구 만수동 111-362",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512628|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512628",
-      "itemNo": "1",
-      "address": "인천광역시 부평구 부개동 120-139",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 116000000,
-      "minimumWon": 116000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 부평구 부개동 120-139",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512642|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512642",
-      "itemNo": "1",
-      "address": "인천광역시 계양구 동양동 622-4",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 129000000,
-      "minimumWon": 90300000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 계양구 동양동 622-4",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512645|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512645",
-      "itemNo": "1",
-      "address": "인천광역시 미추홀구 주안동 1542-29",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 145000000,
-      "minimumWon": 145000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 주안동 1542-29",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512711|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512711",
-      "itemNo": "1",
-      "address": "인천광역시 부평구 부평동 124-21",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 200000000,
-      "minimumWon": 140000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20104",
-      "components": [
-        {
-          "address": "인천광역시 부평구 부평동 124-21",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512737|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512737",
-      "itemNo": "1",
-      "address": "인천광역시 연수구 송도동 316",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 444000000,
-      "minimumWon": 444000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "인천광역시 연수구 송도동 316",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512742|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512742",
-      "itemNo": "1",
-      "address": "인천광역시 미추홀구 주안동 1422-1",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 206000000,
-      "minimumWon": 206000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 주안동 1422-1",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512742|2",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512742",
-      "itemNo": "2",
-      "address": "인천광역시 미추홀구 주안동 1422-1",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 206000000,
-      "minimumWon": 206000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 주안동 1422-1",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512755|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512755",
-      "itemNo": "1",
-      "address": "인천광역시 미추홀구 숭의동 205-12",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 123000000,
-      "minimumWon": 123000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 숭의동 205-12",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512767|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512767",
-      "itemNo": "1",
-      "address": "인천광역시 남동구 간석동 605-20",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 73000000,
-      "minimumWon": 73000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 남동구 간석동 605-20",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512811|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512811",
-      "itemNo": "1",
-      "address": "인천광역시 연수구 송도동 311",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 379000000,
-      "minimumWon": 379000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "인천광역시 연수구 송도동 311",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512850|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512850",
-      "itemNo": "1",
-      "address": "인천광역시 서구 심곡동 327-26",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 137000000,
-      "minimumWon": 137000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 서구 심곡동 327-26",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512894|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512894",
-      "itemNo": "1",
-      "address": "인천광역시 남동구 간석동 108-1",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 138000000,
-      "minimumWon": 138000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "인천광역시 남동구 간석동 108-1",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512896|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512896",
-      "itemNo": "1",
-      "address": "인천광역시 중구 운남동 1600-6",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 817000000,
-      "minimumWon": 817000000,
-      "largeCode": "20000",
-      "mediumCode": "21100",
-      "smallCode": "21101",
-      "components": [
-        {
-          "address": "인천광역시 중구 운남동 1600-6",
-          "largeCode": "20000",
-          "mediumCode": "21100",
-          "smallCode": "21101"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512904|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512904",
-      "itemNo": "1",
-      "address": "인천광역시 남동구 논현동 433",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 12872706000,
-      "minimumWon": 12872706000,
-      "largeCode": "10000",
-      "mediumCode": "10100",
-      "smallCode": "10109",
-      "components": [
-        {
-          "address": "인천광역시 남동구 논현동 433",
-          "largeCode": "10000",
-          "mediumCode": "10100",
-          "smallCode": "10109"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512946|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512946",
-      "itemNo": "1",
-      "address": "인천광역시 미추홀구 숭의동 331-12",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 129000000,
-      "minimumWon": 129000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 숭의동 331-12",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512959|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512959",
-      "itemNo": "1",
-      "address": "인천광역시 서구 석남동 446",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 427000000,
-      "minimumWon": 427000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20104",
-      "components": [
-        {
-          "address": "인천광역시 서구 석남동 446",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경512975|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경512975",
-      "itemNo": "1",
-      "address": "인천광역시 부평구 부개동 164-1",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 127000000,
-      "minimumWon": 127000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 부평구 부개동 164-1",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경513009|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경513009",
-      "itemNo": "1",
-      "address": "인천광역시 미추홀구 숭의동 432-13",
-      "saleDate": "2027-01-06",
-      "appraisalWon": 198000000,
-      "minimumWon": 198000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20104",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 숭의동 432-13",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20104"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경513029|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경513029",
-      "itemNo": "1",
-      "address": "인천광역시 서구 연희동 743-35",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 113000000,
-      "minimumWon": 113000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 서구 연희동 743-35",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경513036|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경513036",
-      "itemNo": "1",
-      "address": "인천광역시 미추홀구 주안동 1518-22",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 110000000,
-      "minimumWon": 110000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 주안동 1518-22",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경513066|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경513066",
-      "itemNo": "1",
-      "address": "인천광역시 서구 경서동 754-2",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 132000000,
-      "minimumWon": 132000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 서구 경서동 754-2",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경513101|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경513101",
-      "itemNo": "1",
-      "address": "인천광역시 서구 심곡동 327-26",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 119000000,
-      "minimumWon": 119000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 서구 심곡동 327-26",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경513127|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경513127",
-      "itemNo": "1",
-      "address": "인천광역시 남동구 간석동 576-22",
-      "saleDate": "2027-01-04",
-      "appraisalWon": 50000000,
-      "minimumWon": 24500000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 남동구 간석동 576-22",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경513172|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경513172",
-      "itemNo": "1",
-      "address": "인천광역시 서구 공촌동 311-5",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 108000000,
-      "minimumWon": 108000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 서구 공촌동 311-5",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경513183|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경513183",
-      "itemNo": "1",
-      "address": "인천광역시 서구 연희동 730-16",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 121000000,
-      "minimumWon": 121000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20106",
-      "components": [
-        {
-          "address": "인천광역시 서구 연희동 730-16",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20106"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경513196|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경513196",
-      "itemNo": "1",
-      "address": "인천광역시 미추홀구 주안동 214-14",
-      "saleDate": "2027-01-05",
-      "appraisalWon": 156000000,
-      "minimumWon": 156000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "인천광역시 미추홀구 주안동 214-14",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경513207|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경513207",
-      "itemNo": "1",
-      "address": "인천광역시 남동구 만수동 967-2",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 120000000,
-      "minimumWon": 84000000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20105",
-      "components": [
-        {
-          "address": "인천광역시 남동구 만수동 967-2",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20105"
-        }
-      ]
-    },
-    {
-      "id": "court-B000240|2025타경513239|1",
-      "region": "인천",
-      "courtCode": "B000240",
-      "courtName": "인천지방법원",
-      "caseNo": "2025타경513239",
-      "itemNo": "1",
-      "address": "인천광역시 중구 운서동 3098-5",
-      "saleDate": "2027-01-07",
-      "appraisalWon": 121000000,
-      "minimumWon": 84700000,
-      "largeCode": "20000",
-      "mediumCode": "20100",
-      "smallCode": "20110",
-      "components": [
-        {
-          "address": "인천광역시 중구 운서동 3098-5",
-          "largeCode": "20000",
-          "mediumCode": "20100",
-          "smallCode": "20110"
-        }
-      ]
     }
   ],
   "validation": {
     "passed": true,
-    "checkedAt": "2026-12-26T21:45:05.881Z",
-    "validatedItems": 779,
+    "checkedAt": "2026-12-27T22:11:48.388Z",
+    "validatedItems": 736,
     "regions": {
-      "서울": 324,
+      "서울": 282,
       "경기": 154,
-      "인천": 301
+      "인천": 300
     },
     "comparedWithPrevious": true,
-    "overlap": 779,
+    "overlap": 620,
     "changed": 0,
-    "notSeenInNewSample": 0,
+    "notSeenInNewSample": 159,
     "note": "형식·표본 비교 검사이며 법원 원문 및 현재 매각 상태를 보증하지 않음",
-    "warnings": [],
+    "warnings": [
+      "이전 시범 목록에서 보이지 않는 물건 159건 (페이지 이동·수집 범위 차이 가능; 낙찰·취하로 단정 금지)"
+    ],
     "changeSamples": []
   }
 }
